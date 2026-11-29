@@ -1,7 +1,7 @@
 # Mahdi Alhakim
 
 Security researcher on AI agents and identity systems, and a software engineer who builds MCP servers and
-agent tooling. Relocating to the U.S.; U.S. citizen, no sponsorship needed.
+agent tooling. Based in Beirut, Lebanon.
 
 - Found and fixed a false SAFE in Microsoft's [RAMPART](https://github.com/microsoft/RAMPART/pull/141): a
   safety probe passed while the agent it tested exfiltrated data on every turn, because a tool-only
