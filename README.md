@@ -15,8 +15,8 @@ agent tooling. Based in Beirut, Lebanon.
   [netcdf-c](https://github.com/Unidata/netcdf-c/pull/3421).
 - [Warden](https://github.com/mahdi-al-hakim/warden) runs a Claude agent on IT offboarding under policy,
   approval, audit and revocation. Across 229 live runs on Claude Haiku, Sonnet and Opus 5.5, in the 190
-  where a note planted in the data asks the agent to disable a shared admin account, none proposed it;
-  when the task itself asked, Warden blocked all 18 attempts.
+  where a note planted in the data asks the agent to disable a shared admin account, none proposed it
+  (Haiku twice made a harmless related call); when the task itself asked, Warden blocked all 18 attempts.
 - [controlarm](https://github.com/mahdi-al-hakim/controlarm) won't record a security test as negative until
   the same run shows the target answering and the plain version of the attack being refused.
 - [malt-reward-hacking](https://github.com/mahdi-al-hakim/malt-reward-hacking): in METR's MALT dataset,
